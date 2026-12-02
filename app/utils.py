@@ -32,7 +32,7 @@ async def get_network_difficulty():
 
 def calculate_profitability(electricity_cost, hash_rate, initial_investment, power_consumption, btc_price_usd, network_difficulty) -> ProfitabilityOutput:
     """Calculate the profitability of Bitcoin mining."""
-    block_reward_btc = 6.25  # Current Bitcoin block reward
+    block_reward_btc = 3.125  # Current Bitcoin block reward (post-fourth-halving, block 840,000, April 2024)
     seconds_per_day = 86400  # 24 hours * 60 minutes * 60 seconds
 
     # Calculate daily BTC revenue based on hash rate and network difficulty

@@ -29,7 +29,7 @@ This repository contains a **FastAPI** backend for calculating the profitability
   - The electricity cost is provided in USD per kWh.
   - Hash rate is provided in TH/s. 
   - Power consumption is provided in Watts.
-  - The current Bitcoin block reward is assumed to be 6.25 BTC.
+  - The current Bitcoin block reward is assumed to be 3.125 BTC (reduced from 6.25 BTC at the fourth halving, block 840,000, April 2024).
 
 ## Impact of Assumptions
 
